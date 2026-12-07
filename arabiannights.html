@@ -4,13 +4,13 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Arabian Nights — Tradução PT-BR | DougRPG</title>
-	<meta name="description" content="Projeto de tradução do Arabian Nights (Super Nintendo) para o português.">
+	<title>Arabian Nights: Sabaku no Seirei Ou — Tradução PT-BR | DougRPG</title>
+	<meta name="description" content="Tradução de Arabian Nights: Sabaku no Seirei Ou (Super Famicom) para o português. Versão 1.0 disponível para download, com a opção de ritmo (grinding) no menu Sistema.">
 	<meta name="theme-color" content="#0a0b1e">
 	<meta property="og:type" content="website">
 	<meta property="og:site_name" content="DougRPG">
 	<meta property="og:title" content="Arabian Nights — Tradução PT-BR">
-	<meta property="og:description" content="Projeto de tradução do Arabian Nights (Super Nintendo) para o português.">
+	<meta property="og:description" content="Tradução de Arabian Nights: Sabaku no Seirei Ou (Super Famicom) para o português. Versão 1.0 disponível para download, com a opção de ritmo (grinding) no menu Sistema.">
 	<meta property="og:image" content="https://dougrpg.github.io/images/arabiannights.jpg">
 	<meta property="og:url" content="https://dougrpg.github.io/arabiannights.html">
 	<meta name="twitter:card" content="summary_large_image">
@@ -55,32 +55,62 @@
 			<div class="project-head">
 				<div>
 					<h1 class="project-title">Arabian Nights</h1>
-					<p class="project-lead">Esta é a página do meu projeto de tradução do Arabian Nights para o português.</p>
-					<p>RPG clássico pra Snes.</p>
+					<p class="project-lead">Esta é a página da minha tradução de Arabian Nights: Sabaku no Seirei Ou (Takara e Pandora Box, 1996), do Super Famicom, para o português. A versão 1.0 já está disponível para download.</p>
+					<p>Todo o texto do jogo está em português, com acentos: as falas, os menus, a loja, o save, o Diário, o combate, os rótulos das cartas, a tela de título, a abertura, o epílogo, os créditos e a tela de fim de jogo. As falas e os menus usam letras de largura variável, com os nomes inteiros dos itens, das magias, das cartas e dos inimigos.</p>
 				</div>
 
+				<!-- data-goatcounter-click: o GoatCounter conta os cliques de cada link (aparecem como eventos no painel) -->
 				<aside class="rpg-window ficha" aria-label="Ficha do projeto">
 					<h2 class="window-title">Status</h2>
 					<dl class="stats">
 						<div><dt>Plataforma</dt><dd>Super Nintendo</dd></div>
 						<div><dt>Idioma</dt><dd>Português</dd></div>
+						<div><dt>Versão</dt><dd class="is-live">1.0</dd></div>
 					</dl>
-					<span class="btn btn--block btn--disabled" aria-disabled="true">Download em breve</span>
+					<a class="btn btn--block btn--download" href="https://github.com/DougRpg/ArabianNights/archive/refs/heads/main.zip" data-goatcounter-click="arabiannights-download">Baixar tradução</a>
+					<ul class="menu">
+						<li><a href="https://github.com/DougRpg/ArabianNights" target="_blank" rel="noopener" data-goatcounter-click="arabiannights-repositorio">Repositório no GitHub</a></li>
+						<li><a href="https://github.com/DougRpg/ArabianNights/issues" target="_blank" rel="noopener">Reportar bugs</a></li>
+					</ul>
 				</aside>
 			</div>
 
-			<section id="screenshots">
+			<section id="ritmo" class="prose page-section">
+				<h2>Ritmo (Grinding)</h2>
+				<div class="feature">
+					<div class="feature__text">
+						<p>Esta é uma novidade que colocamos no jogo e que não existe no original: no menu Sistema, a opção <strong>Ritmo (Grinding)</strong> tem três escolhas: Normal, 2x e 4x. No Normal, o jogo fica como o original. No 2x e no 4x, os combates aleatórios ficam 2 ou 4 vezes mais raros, e cada um rende como 2 ou 4: a experiência, os tams, os itens, as cartas e os gênios.</p>
+						<p>Assim, a progressão do grupo continua a mesma, com metade ou um quarto dos combates. Os chefes e os combates da história continuam como no jogo original.</p>
+					</div>
+					<a class="feature__shot crt" href="images/an-ritmo.png" data-lightbox><img class="pixel" src="images/an-ritmo.png" alt="O menu Sistema com a opção Ritmo (Grinding) no 2x" width="256" height="224" loading="lazy"></a>
+				</div>
+			</section>
+
+			<section id="como-aplicar" class="prose page-section">
+				<h2>Como aplicar</h2>
+				<p>O download traz o <strong>Patcher.html</strong>: abra no navegador, solte a ROM em cima dele e salve o resultado. Ele confere a ROM, tira o cabeçalho de copiadora de 512 bytes, se houver (como nos arquivos .smc), e salva o jogo como .sfc. Nada é enviado para a internet.</p>
+				<p>Se preferir um programa de patch, como o Flips ou o beat, use o <code>ArabianNights_PT-BR_v1.0.bps</code>. O <code>.ips</code> é só para os programas que não aceitam BPS: ele não confere a ROM e, aplicado a um dump diferente, estraga o jogo sem avisar.</p>
+				<p>A ROM tem de ser a original, sem modificações: <strong>Arabian Nights: Sabaku no Seirei Ou (Japan)</strong>, com 2.621.440 bytes (sem o cabeçalho de copiadora) e CRC32 <code>B6DBF57B</code>.</p>
+			</section>
+
+			<section id="screenshots" class="page-section">
 				<h2 class="heading-bar">Screenshots</h2>
 				<ul class="gallery">
-					<li><a class="crt" href="images/an001.png" data-lightbox><img class="pixel" src="images/an001.png" alt="Arabian Nights em português — screenshot 1" width="256" height="224" loading="lazy"></a></li>
-					<li><a class="crt" href="images/an002.png" data-lightbox><img class="pixel" src="images/an002.png" alt="Arabian Nights em português — screenshot 2" width="256" height="224" loading="lazy"></a></li>
-					<li><a class="crt" href="images/an003.png" data-lightbox><img class="pixel" src="images/an003.png" alt="Arabian Nights em português — screenshot 3" width="256" height="224" loading="lazy"></a></li>
-					<li><a class="crt" href="images/an004.png" data-lightbox><img class="pixel" src="images/an004.png" alt="Arabian Nights em português — screenshot 4" width="256" height="224" loading="lazy"></a></li>
-					<li><a class="crt" href="images/an005.png" data-lightbox><img class="pixel" src="images/an005.png" alt="Arabian Nights em português — screenshot 5" width="256" height="224" loading="lazy"></a></li>
-					<li><a class="crt" href="images/an006.png" data-lightbox><img class="pixel" src="images/an006.png" alt="Arabian Nights em português — screenshot 6" width="256" height="224" loading="lazy"></a></li>
-					<li><a class="crt" href="images/an007.png" data-lightbox><img class="pixel" src="images/an007.png" alt="Arabian Nights em português — screenshot 7" width="256" height="224" loading="lazy"></a></li>
-					<li><a class="crt" href="images/an008.png" data-lightbox><img class="pixel" src="images/an008.png" alt="Arabian Nights em português — screenshot 8" width="256" height="224" loading="lazy"></a></li>
-					<li><a class="crt" href="images/an009.png" data-lightbox><img class="pixel" src="images/an009.png" alt="Arabian Nights em português — screenshot 9" width="256" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/an-01-titulo.png" data-lightbox><img class="pixel" src="images/an-01-titulo.png" alt="Tela título em português: Arabian Nights, O Rei dos Espíritos do Deserto" width="256" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/an-02-abertura.png" data-lightbox><img class="pixel" src="images/an-02-abertura.png" alt="A abertura: Há muito, muito tempo, existia um mundo onde os espíritos e os humanos viviam juntos" width="256" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/an-03-prologo-ifrit.png" data-lightbox><img class="pixel" src="images/an-03-prologo-ifrit.png" alt="Ifrit no prólogo: Cala a boca! Não me dê ordens!!" width="256" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/an-04-prologo-suleiman.png" data-lightbox><img class="pixel" src="images/an-04-prologo-suleiman.png" alt="Suleiman relembra o dia da batalha com o Ifrit" width="256" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/an-05-casa.png" data-lightbox><img class="pixel" src="images/an-05-casa.png" alt="Shukran: Esta é a minha casa" width="256" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/an-06-anel.png" data-lightbox><img class="pixel" src="images/an-06-anel.png" alt="Shukran: Aaah! Um homem acabou de sair do anel?!" width="256" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/an-07-contrato.png" data-lightbox><img class="pixel" src="images/an-07-contrato.png" alt="Ifrit: Eu estou preso a este Anel do Contrato até que eu realize 1.000 desejos" width="256" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/an-08-guarda.png" data-lightbox><img class="pixel" src="images/an-08-guarda.png" alt="Um guarda desconfia de já ter visto o grupo" width="256" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/an-09-nome.png" data-lightbox><img class="pixel" src="images/an-09-nome.png" alt="A tela do nome, com as letras acentuadas" width="256" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/an-10-menu.png" data-lightbox><img class="pixel" src="images/an-10-menu.png" alt="O menu do campo, com a ficha da Shukran" width="256" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/an-11-itens.png" data-lightbox><img class="pixel" src="images/an-11-itens.png" alt="A lista de itens especiais, com a descrição" width="256" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/an-12-diario.png" data-lightbox><img class="pixel" src="images/an-12-diario.png" alt="Uma página do Diário" width="256" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/an-13-loja.png" data-lightbox><img class="pixel" src="images/an-13-loja.png" alt="A loja de armas" width="256" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/an-14-combate.png" data-lightbox><img class="pixel" src="images/an-14-combate.png" alt="Um combate" width="256" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/an-15-creditos.png" data-lightbox><img class="pixel" src="images/an-15-creditos.png" alt="Os créditos, com a tradução de DougRPG" width="256" height="224" loading="lazy"></a></li>
 				</ul>
 			</section>
 		</div>

@@ -1477,6 +1477,52 @@ body:has(.prose)::after {
 	width: min(100%, 504px);
 }
 
+/* Texto com uma screenshot ao lado (embaixo, em telas menores); a imagem abre no visualizador */
+.feature {
+	display: grid;
+	align-items: start;
+	gap: 1.5rem 3rem;
+}
+
+@media (min-width: 1100px) {
+	.feature {
+		grid-template-columns: minmax(0, 1fr) 520px;
+	}
+}
+
+.feature__text p:last-child {
+	margin-bottom: 0;
+}
+
+.feature__shot {
+	--edge: var(--line-2);
+	display: block;
+	width: calc(100% - var(--px) * 2);
+	max-width: 512px;
+	margin: var(--px);
+	overflow: hidden;
+	background: #000;
+	cursor: zoom-in;
+	box-shadow:
+		0 calc(var(--px) * -1) 0 0 var(--edge),
+		0 var(--px) 0 0 var(--edge),
+		calc(var(--px) * -1) 0 0 0 var(--edge),
+		var(--px) 0 0 0 var(--edge);
+}
+
+.feature__shot:hover,
+.feature__shot:focus-visible {
+	--edge: var(--yellow);
+}
+
+.feature__shot img {
+	width: 100%;
+}
+
+.feature__shot:hover::after {
+	opacity: 0.3;
+}
+
 
 /* 10. Galeria e visualizador de imagens
    ========================================================================== */
