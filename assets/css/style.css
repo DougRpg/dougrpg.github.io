@@ -1490,6 +1490,17 @@ body:has(.prose)::after {
 	}
 }
 
+/* "feature--wide": para screenshots de 320 de largura (Mega Drive), mostradas em 2x exato */
+@media (min-width: 1200px) {
+	.feature--wide {
+		grid-template-columns: minmax(0, 1fr) 648px;
+	}
+}
+
+.feature--wide .feature__shot {
+	max-width: 640px;
+}
+
 .feature__text p:last-child {
 	margin-bottom: 0;
 }

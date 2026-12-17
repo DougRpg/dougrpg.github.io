@@ -5,12 +5,12 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>Phantasy Star II — Tradução PT-BR | DougRPG</title>
-	<meta name="description" content="Tradução de Phantasy Star II (Mega Drive) para o português, com todo o texto do jogo traduzido. Lançamento em breve.">
+	<meta name="description" content="Tradução de Phantasy Star II (Mega Drive) para o português, com todo o texto do jogo traduzido. Versão 1.0 disponível para download, com a opção de ritmo (grinding) nas Opções.">
 	<meta name="theme-color" content="#0a0b1e">
 	<meta property="og:type" content="website">
 	<meta property="og:site_name" content="DougRPG">
 	<meta property="og:title" content="Phantasy Star II — Tradução PT-BR">
-	<meta property="og:description" content="Tradução de Phantasy Star II (Mega Drive) para o português, com todo o texto do jogo traduzido. Lançamento em breve.">
+	<meta property="og:description" content="Tradução de Phantasy Star II (Mega Drive) para o português, com todo o texto do jogo traduzido. Versão 1.0 disponível para download, com a opção de ritmo (grinding) nas Opções.">
 	<meta property="og:image" content="https://dougrpg.github.io/images/ps2-titulo-3x.png">
 	<meta property="og:url" content="https://dougrpg.github.io/phantasystar2.html">
 	<meta name="twitter:card" content="summary_large_image">
@@ -57,9 +57,8 @@
 			<div class="project-head">
 				<div>
 					<h1 class="project-title">Phantasy Star II</h1>
-					<p class="project-lead">Esta é a página da minha tradução de Phantasy Star II, de Mega Drive, para o português.</p>
-					<p>Todo o texto do jogo está em português, com acentos: as falas, a abertura, a narração da história, o final, os perfis dos personagens, os menus, as lojas, a batalha, a tela de título e os créditos.</p>
-					<p>O patch sai em breve.</p>
+					<p class="project-lead">Esta é a página da minha tradução de Phantasy Star II, de Mega Drive, para o português. A versão 1.0 já está disponível para download, ainda em testes.</p>
+					<p>Todo o texto do jogo está em português, com acentos: as falas, a abertura, a narração da história, o final, os perfis dos personagens, os menus, as lojas, a batalha, a tela de título e os créditos. As falas e as janelas usam letras de largura variável, as mensagens não têm mais limite de tamanho, e os itens, as técnicas e os inimigos aparecem com o nome inteiro. Os menus e a batalha ganharam o estilo de Phantasy Star IV.</p>
 				</div>
 
 				<aside class="rpg-window ficha" aria-label="Ficha do projeto">
@@ -67,11 +66,56 @@
 					<dl class="stats">
 						<div><dt>Plataforma</dt><dd>Mega Drive</dd></div>
 						<div><dt>Idioma</dt><dd>Português</dd></div>
-						<div><dt>Tradução</dt><dd class="is-live">Pronta</dd></div>
+						<div><dt>Versão</dt><dd class="is-live">1.0</dd></div>
 					</dl>
-					<span class="btn btn--block btn--disabled" aria-disabled="true">Download em breve</span>
+					<a class="btn btn--block btn--download" href="https://github.com/DougRpg/PhantasyStar2/archive/refs/heads/main.zip" data-goatcounter-click="phantasystar2-download">Baixar tradução</a>
+					<ul class="menu">
+						<li><a href="https://github.com/DougRpg/PhantasyStar2" target="_blank" rel="noopener" data-goatcounter-click="phantasystar2-repositorio">Repositório no GitHub</a></li>
+						<li><a href="https://github.com/DougRpg/PhantasyStar2/issues" target="_blank" rel="noopener">Reportar bugs</a></li>
+					</ul>
 				</aside>
 			</div>
+
+			<section id="ritmo" class="prose page-section">
+				<h2>Ritmo (Grinding)</h2>
+				<div class="feature feature--wide">
+					<div class="feature__text">
+						<p>Esta é uma novidade que eu coloquei no jogo e que não existe no original: nas Opções, que abrem com o botão Start no campo, a linha <strong>Ritmo</strong> tem três escolhas: Normal, 2x e 4x. No Normal, o jogo fica como era. No 2x, há metade das batalhas aleatórias, e cada uma dá o dobro de experiência e de mesetas; no 4x, há um quarto delas, e cada uma dá quatro vezes mais.</p>
+						<p>É para quem quer menos grinding. As batalhas de chefe e de evento não mudam, e a escolha fica gravada com o jogo.</p>
+					</div>
+					<a class="feature__shot crt" href="images/ps2-ritmo.png" data-lightbox><img class="pixel" src="images/ps2-ritmo.png" alt="As Opções com a linha Ritmo no 2x" width="320" height="224" loading="lazy"></a>
+				</div>
+			</section>
+
+			<section id="como-aplicar" class="prose page-section">
+				<h2>Como aplicar</h2>
+				<p>O download traz o <strong>Patcher.html</strong>: abra no navegador, solte a ROM em cima dele e salve o resultado.</p>
+				<p>Serve qualquer uma das duas versões do cartucho, sem modificações. Se preferir um programa de patch, como o Flips ou o beat, use o BPS da sua versão. Os dois dão a mesma ROM.</p>
+				<div class="table-wrap table-wrap--stack">
+					<table>
+						<thead>
+							<tr>
+								<th scope="col">ROM</th>
+								<th scope="col">CRC32</th>
+								<th scope="col">Patch</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<td>Phantasy Star II (USA, Europe) (Rev A)</td>
+								<td><code>904FA047</code></td>
+								<td><code>PS2_PT-BR_v1.0.bps</code></td>
+							</tr>
+							<tr>
+								<td>Phantasy Star II (USA, Europe)</td>
+								<td><code>0D07D0EF</code></td>
+								<td><code>PS2_PT-BR_v1.0_REV01.bps</code></td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+				<p>Se prefere IPS, utilize o arquivo <code>PS2_PT-BR_v1.0.ips</code>.</p>
+			</section>
 
 			<section id="screenshots" class="page-section">
 				<h2 class="heading-bar">Screenshots</h2>
@@ -84,7 +128,6 @@
 					<li><a class="crt" href="images/ps2-06-itens.png" data-lightbox><img class="pixel" src="images/ps2-06-itens.png" alt="A lista de itens" width="320" height="224" loading="lazy"></a></li>
 					<li><a class="crt" href="images/ps2-07-estado.png" data-lightbox><img class="pixel" src="images/ps2-07-estado.png" alt="A tela de estado, com o retrato" width="320" height="224" loading="lazy"></a></li>
 					<li><a class="crt" href="images/ps2-08-equipar.png" data-lightbox><img class="pixel" src="images/ps2-08-equipar.png" alt="O equipamento, com a comparação de Ataque, Defesa e Agilidade" width="320" height="224" loading="lazy"></a></li>
-					<li><a class="crt" href="images/ps2-09-opcoes.png" data-lightbox><img class="pixel" src="images/ps2-09-opcoes.png" alt="As opções: velocidade da batalha e das mensagens e o clarão de dano" width="320" height="224" loading="lazy"></a></li>
 					<li><a class="crt" href="images/ps2-10-loja.png" data-lightbox><img class="pixel" src="images/ps2-10-loja.png" alt="Uma loja" width="320" height="224" loading="lazy"></a></li>
 					<li><a class="crt" href="images/ps2-11-data-memory.png" data-lightbox><img class="pixel" src="images/ps2-11-data-memory.png" alt="A Data Memory diz quanto falta para subir de nível" width="320" height="224" loading="lazy"></a></li>
 					<li><a class="crt" href="images/ps2-12-batalha.png" data-lightbox><img class="pixel" src="images/ps2-12-batalha.png" alt="A batalha, com os comandos" width="320" height="224" loading="lazy"></a></li>
