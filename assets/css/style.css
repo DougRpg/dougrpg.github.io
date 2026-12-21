@@ -1477,6 +1477,43 @@ body:has(.prose)::after {
 	width: min(100%, 504px);
 }
 
+/* Lista "o que mais muda": o nome de cada item ao lado da descrição (embaixo, no celular) */
+.changes {
+	max-width: 900px;
+	margin: 0;
+}
+
+.changes > div {
+	display: grid;
+	align-items: baseline;
+	gap: 0.2rem 1.5rem;
+	padding: 0.85rem 0;
+	border-top: 2px dashed var(--line);
+}
+
+.changes > div:first-child {
+	padding-top: 0.25rem;
+	border-top: 0;
+}
+
+@media (min-width: 720px) {
+	.changes > div {
+		grid-template-columns: 210px minmax(0, 1fr);
+	}
+}
+
+.changes dt {
+	font-family: var(--font-term);
+	font-size: 1.375rem;
+	line-height: 1.2;
+	color: var(--yellow);
+}
+
+.changes dd {
+	margin: 0;
+	line-height: 1.6;
+}
+
 /* Texto com uma screenshot ao lado (embaixo, em telas menores); a imagem abre no visualizador */
 .feature {
 	display: grid;
