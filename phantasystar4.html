@@ -5,12 +5,12 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>Phantasy Star IV — Tradução PT-BR | DougRPG</title>
-	<meta name="description" content="Projeto de tradução do Phantasy Star IV (Mega Drive) para o português.">
+	<meta name="description" content="Tradução de Phantasy Star IV (Mega Drive) para o português: O Fim do Milênio, com todo o texto do jogo traduzido. Versão 1.0 disponível para download, com a opção de ritmo (grinding) no menu Sistema.">
 	<meta name="theme-color" content="#0a0b1e">
 	<meta property="og:type" content="website">
 	<meta property="og:site_name" content="DougRPG">
 	<meta property="og:title" content="Phantasy Star IV — Tradução PT-BR">
-	<meta property="og:description" content="Projeto de tradução do Phantasy Star IV (Mega Drive) para o português.">
+	<meta property="og:description" content="Tradução de Phantasy Star IV (Mega Drive) para o português: O Fim do Milênio, com todo o texto do jogo traduzido. Versão 1.0 disponível para download, com a opção de ritmo (grinding) no menu Sistema.">
 	<meta property="og:image" content="https://dougrpg.github.io/images/ps4-capa.jpg">
 	<meta property="og:url" content="https://dougrpg.github.io/phantasystar4.html">
 	<meta name="twitter:card" content="summary_large_image">
@@ -57,8 +57,9 @@
 			<div class="project-head">
 				<div>
 					<h1 class="project-title">Phantasy Star IV</h1>
-					<p class="project-lead">Esta é a página do meu projeto de tradução do Phantasy Star IV de Mega Drive para o português.</p>
-					<p>A tradução está em fase de revisão.</p>
+					<p class="project-lead">Esta é a página da minha tradução de Phantasy Star IV, de Mega Drive, para o português. Em português, o subtítulo é O Fim do Milênio. A versão 1.0 já está disponível para download.</p>
+					<p>O objetivo é que esta seja a versão definitiva do jogo em português, com o texto completo, sem limitações de tamanho e com acentos.</p>
+					<p>Todo o texto do jogo está em português: as falas, o poema e a história da abertura, o que aparece ao examinar, as lojas e as pousadas, as descrições dos itens, os letreiros dos lugares, os menus, a batalha, a tela de título e os créditos.</p>
 				</div>
 
 				<aside class="rpg-window ficha" aria-label="Ficha do projeto">
@@ -66,26 +67,64 @@
 					<dl class="stats">
 						<div><dt>Plataforma</dt><dd>Mega Drive</dd></div>
 						<div><dt>Idioma</dt><dd>Português</dd></div>
-						<div><dt>Status</dt><dd class="is-soon">Em revisão</dd></div>
+						<div><dt>Versão</dt><dd class="is-live">1.0</dd></div>
 					</dl>
-					<span class="btn btn--block btn--disabled" aria-disabled="true">Download em breve</span>
+					<a class="btn btn--block btn--download" href="https://github.com/DougRpg/PhantasyStar4/archive/refs/heads/main.zip" data-goatcounter-click="phantasystar4-download">Baixar tradução</a>
+					<ul class="menu">
+						<li><a href="https://github.com/DougRpg/PhantasyStar4" target="_blank" rel="noopener" data-goatcounter-click="phantasystar4-repositorio">Repositório no GitHub</a></li>
+						<li><a href="https://github.com/DougRpg/PhantasyStar4/issues" target="_blank" rel="noopener">Reportar bugs</a></li>
+					</ul>
 				</aside>
 			</div>
+
+			<section id="ritmo" class="prose page-section">
+				<h2>Ritmo (Grinding)</h2>
+				<div class="feature feature--wide">
+					<div class="feature__text">
+						<p>Esta é uma novidade que eu coloquei no jogo e que não existe no original: no menu Sistema, que abre com o botão Start, a opção <strong>Ritmo</strong> tem três escolhas: Normal, 2x e 4x. No Normal, o jogo fica como era. No 2x, há metade das batalhas aleatórias, e cada uma dá o dobro de experiência e de mesetas e tem o dobro de chance de dar um item; no 4x, há um quarto delas, e cada uma dá quatro vezes mais.</p>
+						<p>É para quem quer menos grinding. As batalhas de chefe e de evento não mudam, e a escolha fica gravada com o jogo.</p>
+					</div>
+					<a class="feature__shot crt" href="images/ps4-ritmo.png" data-lightbox><img class="pixel" src="images/ps4-ritmo.png" alt="O menu Sistema com a opção Ritmo no 2x" width="320" height="224" loading="lazy"></a>
+				</div>
+			</section>
+
+			<section id="o-que-mais-muda" class="page-section">
+				<h2 class="heading-bar">O que mais muda</h2>
+				<dl class="changes">
+					<div><dt>Texto</dt><dd>Letras de largura variável na fala e nos menus, com o acento acima da letra e a maiúscula inteira.</dd></div>
+					<div><dt>Nomes</dt><dd>Itens, técnicas e habilidades aparecem com o nome inteiro, e nenhum nome sai cortado: menus de campo, lojas, batalha, estado e equipamento.</dd></div>
+					<div><dt>Estado</dt><dd>A tela de estado diz "Experiência" e "Próximo nível", cada número na linha de baixo.</dd></div>
+					<div><dt>Correções</dt><dd>As do projeto do disassembly de Phantasy Star IV, de lory90: os defeitos do nível 99, os atributos que não subiam ao passar de nível, o elemento do escudo que passava para a arma, o morador de Aiedo que travava o jogo, o travamento com esquerda e direita juntas, entre outras.</dd></div>
+					<div><dt>Inimigos</dt><dd>Os dois que o jogo original deixou sem uso voltam às batalhas.</dd></div>
+					<div><dt>Golpe crítico</dt><dd>A tela não pisca mais: o clarão some aos poucos.</dd></div>
+				</dl>
+			</section>
+
+			<section id="como-aplicar" class="prose page-section">
+				<h2>Como aplicar</h2>
+				<p>O download traz o <strong>Patcher.html</strong>: abra no navegador, solte a ROM em cima dele e salve o resultado.</p>
+				<p>A ROM tem de ser a original, sem modificações: <strong>Phantasy Star IV (USA)</strong>, com CRC32 <code>FE236442</code>. Se preferir um programa de patch, como o Flips ou o beat, use o <code>PS4_PT-BR_v1.0.bps</code>.</p>
+				<p>Se prefere IPS, utilize o arquivo <code>PS4_PT-BR_v1.0.ips</code>.</p>
+			</section>
 
 			<section id="screenshots" class="page-section">
 				<h2 class="heading-bar">Screenshots</h2>
 				<ul class="gallery">
 					<li><a class="crt" href="images/ps4-01-titulo.png" data-lightbox><img class="pixel" src="images/ps4-01-titulo.png" alt="Tela título traduzida: Phantasy Star, O fim do milênio" width="320" height="224" loading="lazy"></a></li>
-					<li><a class="crt" href="images/ps4-04-historia-de-algol-1.png" data-lightbox><img class="pixel" src="images/ps4-04-historia-de-algol-1.png" alt="Introdução contando a história do sistema solar de Algol" width="320" height="224" loading="lazy"></a></li>
-					<li><a class="crt" href="images/ps4-10-abertura-2.png" data-lightbox><img class="pixel" src="images/ps4-10-abertura-2.png" alt="Abertura: diálogo sobre o primeiro trabalho como Caçador" width="320" height="224" loading="lazy"></a></li>
-					<li><a class="crt" href="images/ps4-14-aiedo-2.png" data-lightbox><img class="pixel" src="images/ps4-14-aiedo-2.png" alt="Diálogo na cidade de Aiedo" width="320" height="224" loading="lazy"></a></li>
-					<li><a class="crt" href="images/ps4-18-mapa-2.png" data-lightbox><img class="pixel" src="images/ps4-18-mapa-2.png" alt="Diálogo no mapa do mundo" width="320" height="224" loading="lazy"></a></li>
-					<li><a class="crt" href="images/ps4-19-narracao-1.png" data-lightbox><img class="pixel" src="images/ps4-19-narracao-1.png" alt="Narração da história no ano AW 2284" width="320" height="224" loading="lazy"></a></li>
-					<li><a class="crt" href="images/ps4-21-academia.png" data-lightbox><img class="pixel" src="images/ps4-21-academia.png" alt="Diálogo na Academia" width="320" height="224" loading="lazy"></a></li>
-					<li><a class="crt" href="images/ps4-25-itens-descricao.png" data-lightbox><img class="pixel" src="images/ps4-25-itens-descricao.png" alt="Menu de itens com a descrição do item" width="320" height="224" loading="lazy"></a></li>
-					<li><a class="crt" href="images/ps4-27-estado.png" data-lightbox><img class="pixel" src="images/ps4-27-estado.png" alt="Tela de estado da personagem Lyla" width="320" height="224" loading="lazy"></a></li>
-					<li><a class="crt" href="images/ps4-31-batalha.png" data-lightbox><img class="pixel" src="images/ps4-31-batalha.png" alt="Batalha contra o Verme da Areia" width="320" height="224" loading="lazy"></a></li>
-					<li><a class="crt" href="images/ps4-34-batalha-experiencia.png" data-lightbox><img class="pixel" src="images/ps4-34-batalha-experiencia.png" alt="Fim de batalha mostrando a experiência e as mesetas ganhas" width="320" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/ps4-02-poema.png" data-lightbox><img class="pixel" src="images/ps4-02-poema.png" alt="O poema da abertura" width="320" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/ps4-03-historia-de-algol.png" data-lightbox><img class="pixel" src="images/ps4-03-historia-de-algol.png" alt="A história do sistema solar de Algol, na abertura" width="320" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/ps4-04-abertura.png" data-lightbox><img class="pixel" src="images/ps4-04-abertura.png" alt="Lyla: A partir de hoje, você é o parceiro oficial da Lyla aqui!" width="320" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/ps4-05-aiedo.png" data-lightbox><img class="pixel" src="images/ps4-05-aiedo.png" alt="Rudy, na cidade de Aiedo" width="320" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/ps4-06-mapa.png" data-lightbox><img class="pixel" src="images/ps4-06-mapa.png" alt="Lyla, no mapa do mundo" width="320" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/ps4-07-narracao.png" data-lightbox><img class="pixel" src="images/ps4-07-narracao.png" alt="Narração da história no ano AW 2284" width="320" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/ps4-08-menu-de-campo.png" data-lightbox><img class="pixel" src="images/ps4-08-menu-de-campo.png" alt="O menu do campo" width="320" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/ps4-09-itens.png" data-lightbox><img class="pixel" src="images/ps4-09-itens.png" alt="A lista de itens, com a descrição do Monomate" width="320" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/ps4-10-equipar.png" data-lightbox><img class="pixel" src="images/ps4-10-equipar.png" alt="O equipamento de Rudy" width="320" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/ps4-11-estado.png" data-lightbox><img class="pixel" src="images/ps4-11-estado.png" alt="A tela de estado de Lyla" width="320" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/ps4-13-batalha.png" data-lightbox><img class="pixel" src="images/ps4-13-batalha.png" alt="Batalha contra o Verme da Areia" width="320" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/ps4-14-batalha-habilidades.png" data-lightbox><img class="pixel" src="images/ps4-14-batalha-habilidades.png" alt="As habilidades de Rudy na batalha" width="320" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/ps4-15-batalha-vitoria.png" data-lightbox><img class="pixel" src="images/ps4-15-batalha-vitoria.png" alt="Fim de batalha, com a experiência e as mesetas ganhas" width="320" height="224" loading="lazy"></a></li>
+					<li><a class="crt" href="images/ps4-16-batalha-nivel.png" data-lightbox><img class="pixel" src="images/ps4-16-batalha-nivel.png" alt="Os aumentos ao subir de nível" width="320" height="224" loading="lazy"></a></li>
 					<li><a class="crt" href="images/ps4-41-creditos-obrigado-por-jogar.png" data-lightbox><img class="pixel" src="images/ps4-41-creditos-obrigado-por-jogar.png" alt="Créditos finais: Obrigado por jogar" width="320" height="224" loading="lazy"></a></li>
 					<li><a class="crt" href="images/ps4-44-fim.png" data-lightbox><img class="pixel" src="images/ps4-44-fim.png" alt="Tela final com o gráfico &quot;Fim&quot; traduzido" width="320" height="224" loading="lazy"></a></li>
 				</ul>
